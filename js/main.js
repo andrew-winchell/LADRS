@@ -451,7 +451,7 @@ require([
                 }
             },
             minScale: 2500000,
-            definitionExpression: "Program = 'Archer'"
+            definitionExpression: "1=1"
         });
     
         const existingRoutesLyr = new FeatureLayer ({
@@ -1275,7 +1275,7 @@ require([
             let wrappedInQuotes = selectedArr.map((oid) => `'${oid}'`);
             let itemString = wrappedInQuotes.join(",");
 
-            existingRoutesLyr.definitionExpression = "Program = 'Archer' AND OBJECTID IN (" + itemString + ")";
+            existingRoutesLyr.definitionExpression = "OBJECTID IN (" + itemString + ")";
         });
 
         function updateRouteRenderer (objectId, routeSelected) {
@@ -1635,7 +1635,7 @@ require([
                     let wrappedInQuotes = selectedArr.map((oid) => `'${oid}'`);
                     let itemString = wrappedInQuotes.join(",");
         
-                    existingRoutesLyr.definitionExpression = "Program = 'Archer' AND OBJECTID IN (" + itemString + ")";
+                    existingRoutesLyr.definitionExpression = "OBJECTID IN (" + itemString + ")";
 
                     // Delete the current list of existing routes
                     $("#existing-routes").empty();
